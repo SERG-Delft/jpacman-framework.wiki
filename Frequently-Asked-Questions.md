@@ -1,4 +1,4 @@
-Below you can find a number of Frequently Asked Questions regarding the labwork of *TI1706 - Software Quality and Testing*.
+Below you can find a number of Frequently Asked Questions regarding the labwork of *TI1706 - Softwarequality and Testing*.
 
 #### How do I contact the Teaching Team?
 
