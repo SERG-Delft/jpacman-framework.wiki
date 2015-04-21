@@ -24,7 +24,8 @@ On windows in git bash:
 
     eval `ssh-agent`
     ssh-add ~/.ssh/id_rsa
-    
+
+For more information please check: https://github.com/devhub-tud/devhub/wiki/Generating-SSH-keys    
 
 #### Eclipse is Complaining about missing a JDK
 
@@ -37,7 +38,8 @@ Your Eclipse should know about this JDK. You can specifically set the location E
 #### Which Java Version do I need?
 
 As specified in the pom.xml, the minimum requirement is Java 1.7
-Things will also work with 1.8
+
+(JPF will also work with 1.8)
 
 #### My Project is Full of Compile Errors
 
