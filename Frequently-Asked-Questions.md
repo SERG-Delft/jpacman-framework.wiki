@@ -55,3 +55,6 @@ If not, enable this via:
     `<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>`
 Add the following line after the line you just found:
     `<javadocExecutable>${java.home}/../bin/javadoc</javadocExecutable>`
+
+### I can't get SourceTree to work
+If SourceTree complains that the git url is not a repository: make sure that the SSH-key is set up correctly. Furthermore the key should be referenced in `Tools -> Options -> General -> SSH Client Configuration` and the specified SSH client should be OpenSSH.
