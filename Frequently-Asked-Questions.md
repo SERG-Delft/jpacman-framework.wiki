@@ -10,7 +10,7 @@ We use Slack for all communication.
 
 #### Is attending the lab compulsory?
 
-No, it is not. You do need to sign off your work with your partner though, in order to get feedback from the TAs, before you submit your final version of each part.
+No, it is not. You do need to hand in your work with your partner though, in order to get feedback from the TAs, before you submit your final version of each part. However to get quick answers to your questions, it is highly recommended to come by the lab.
 
 #### Is it necessary to send an email about the group you're in?
 
