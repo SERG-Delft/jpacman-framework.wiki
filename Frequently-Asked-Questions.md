@@ -39,7 +39,8 @@ For more information please check: https://github.com/devhub-tud/devhub/wiki/Gen
 
 As specified in the pom.xml, the minimum requirement is Java 1.8
 
-#### My Project is Full of Compile Errors
+#### My Eclipse Project is Full of Compile Errors
+*Note: this is only applicable if you are using Eclipse*
 
 Did you import your project as a _maven_ project?
 
