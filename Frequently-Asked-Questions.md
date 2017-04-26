@@ -2,7 +2,11 @@ Below you can find a number of Frequently Asked Questions regarding the labwork 
 
 #### How do I contact the Teaching Team?
 
-Use email `ti1706.skt@gmail.com`.
+We use Slack for all communication.
+
+- If you have a problem with DevHub, use the channel #dev-the-hub
+- If you have a general question about the assignment, use the channel #general
+- If you have a specific question, ask in #general for help. A TA will reach out to you as soon as we can. **Do not post (partial) solutions in a public channel. That is considered fraud.**
 
 #### Is attending the lab compulsory?
 
@@ -27,19 +31,9 @@ On windows in git bash:
 
 For more information please check: https://github.com/devhub-tud/devhub/wiki/Generating-SSH-keys    
 
-#### Eclipse is Complaining about missing a JDK
-
-Double check you have a JDK installed.
-
-Your Eclipse should know about this JDK. You can specifically set the location Eclipse via:
-
-    (Windows) -> Preferences -> Java -> Installed JREs
-
 #### Which Java Version do I need?
 
-As specified in the pom.xml, the minimum requirement is Java 1.7
-
-(JPF will also work with 1.8)
+As specified in the pom.xml, the minimum requirement is Java 1.8
 
 #### My Project is Full of Compile Errors
 
@@ -58,3 +52,11 @@ Add the following line after the line you just found:
 
 ### I can't get SourceTree to work
 If SourceTree complains that the git url is not a repository: make sure that the SSH-key is set up correctly. Furthermore the key should be referenced in `Tools -> Options -> General -> SSH Client Configuration` and the specified SSH client should be OpenSSH.
+
+#### Eclipse is Complaining about missing a JDK
+
+Double check you have a JDK installed.
+
+Your Eclipse should know about this JDK. You can specifically set the location Eclipse via:
+
+    (Windows) -> Preferences -> Java -> Installed JREs
