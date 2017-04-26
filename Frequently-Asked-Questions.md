@@ -20,7 +20,7 @@ No, this will be automatically registered on DevHub.
 
 Double check that you did not forget to add the ssh key to the authentication agent and thus are unable to authenticate with the server. Adding the key is done with:
 
-     ssh-add ./path/tokey
+     ssh-add ./path/token
 
 One of the signs that you forgot this, is that git asks you for a password.
 
