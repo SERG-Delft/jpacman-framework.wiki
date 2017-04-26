@@ -13,7 +13,7 @@ We use Slack for all communication.
 No, it is not. You do need to hand in your work with your partner though, in order to get feedback from the TAs, before you submit your final version of each part. However to get quick answers to your questions, it is highly recommended to come by the lab.
 
 #### Why can't I login to devhub?
-If you are sure you are using the right netid/password combination? If yes, first try to login to the TUDelft Password server: https://password.tudelft.nl/pwm/private/Login
+Are you sure you are using the right netid/password combination? If yes, first try to login to the TUDelft Password server: https://password.tudelft.nl/pwm/private/Login
 If so and the problem persists try and see if a password reset helps.
 
 #### Is it necessary to send an email about the group you're in?
