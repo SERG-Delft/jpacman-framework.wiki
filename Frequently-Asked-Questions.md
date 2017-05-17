@@ -8,6 +8,16 @@ We use Slack for all communication.
 - If you have a general question about the assignment, use the channel #general
 - If you have a specific question, ask in #general for help. A TA will reach out to you as soon as we can. **Do not post (partial) solutions in a public channel. That is considered fraud.**
 
+#### How do I generate a pdf from markdown?
+
+- Install pandoc (https://github.com/jgm/pandoc/releases/tag/1.19.2.1)
+- Install xelatex (http://www.texts.io/support/0002/)
+- Open (Git) Bash
+- Make sure that both pandoc and xelatex are reachable via the command line. You can check this by running `which pandoc` and `which xelatex` respectively.
+  - If one or both commands did not return a path spec, you need to edit your `PATH` environment variable. Search for "Edit environment variable", select `PATH`, add a new path with `new` and then select the folder in which you installed these tools
+- Go to the directory that contains your markdown file
+- Execute `pandoc report.md --latex-engine=xelatex -o report.pdf`
+
 #### Is attending the lab compulsory?
 
 No, it is not. You do need to hand in your work with your partner though, in order to get feedback from the TAs, before you submit your final version of each part. However to get quick answers to your questions, it is highly recommended to come by the lab.
