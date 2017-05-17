@@ -65,3 +65,13 @@ Double check you have a JDK installed.
 Your Eclipse should know about this JDK. You can specifically set the location Eclipse via:
 
     (Windows) -> Preferences -> Java -> Installed JREs
+
+#### Devhub reports a compilation error on a userstory
+
+An example compilation error is:
+```
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.1:testCompile (default-testCompile) on project stqe-lab-group-XX: Compilation failure
+[ERROR] /home/tim/Projects/software-quality-and-testing/group-XX/src/test/java/e2e/features/suspend/SuspendStepDefs.java:[20,8] class userStory4 is public, should be declared in a file named userStory4.java
+```
+
+This means that the `userStory4.feature` file is empty and not committed. Commit a file with correct contents to resolve this issue.
