@@ -10,6 +10,25 @@ We use Slack for all communication.
 
 #### How do I generate a pdf from markdown?
 
+##### Simple
+
+http://www.markdowntopdf.com/
+
+Upload your markdown and download pdf.
+
+##### VSCode
+
+Install [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf)
+
+`ext install markdown-pdf`
+
+
+##### Atom
+
+Install [Markdown PDF](https://atom.io/packages/markdown-pdf)
+
+##### Using the commandline
+
 - Install pandoc (https://github.com/jgm/pandoc/releases/tag/1.19.2.1)
 - Install xelatex (http://www.texts.io/support/0002/)
 - Open (Git) Bash
@@ -67,6 +86,8 @@ Add the following line after the line you just found:
 
 ### I can't get SourceTree to work
 If SourceTree complains that the git url is not a repository: make sure that the SSH-key is set up correctly. Furthermore the key should be referenced in `Tools -> Options -> General -> SSH Client Configuration` and the specified SSH client should be OpenSSH.
+
+[Also see "Generating SSH keys"](https://github.com/devhub-tud/devhub/wiki/Generating-SSH-keys#step-6-optional-adding-the-project-to-sourcetree)
 
 #### Eclipse is Complaining about missing a JDK
 
