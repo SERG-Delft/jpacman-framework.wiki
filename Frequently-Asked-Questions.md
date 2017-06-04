@@ -6,7 +6,7 @@ We use Slack for all communication.
 
 - If you have a problem with DevHub, use the channel #dev-the-hub
 - If you have a general question about the assignment, use the channel #general
-- If you have a specific question, ask in #general for help. A TA will reach out to you as soon as we can. **Do not post (partial) solutions in a public channel. That is considered fraud.**
+- If you have a specific question, ask in #general for help. A TA will reach out to you as soon as we can. Do not message TA's directly. **Do not post (partial) solutions in a public channel. That is considered fraud.**
 
 #### How do I generate a pdf from markdown?
 
